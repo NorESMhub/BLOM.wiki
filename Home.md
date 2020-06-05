@@ -2,7 +2,7 @@
 
 This wiki is mainly documenting how to work with the BLOM repository with git and GitHub.
 
-See [NorESM documentation](https://noresm-docs.readthedocs.io/en/noresm2/) for BLOM user documentation.
+See [NorESM documentation](https://noresm-docs.readthedocs.io/en/noresm2/) for BLOM/iHAMOCC user documentation.
 
 ***
 ## Contributing to BLOM/iHAMOCC
@@ -20,9 +20,12 @@ Please refer to the [gitHub help pages](https://help.github.com/en/github) for i
 ## Forking workflow
 Developers should mainly use a forking workflow for contributions to BLOM/iHAMOCC, as this encourages regular code review of all changes. The forking layout we aim for is described in this [coderefienry](https://coderefinery.github.io/git-collaborative/03-distributed/) instruction page. Contributors are strongly encouraged to read through these instructions, and note in particular the respective roles of the `central repository`, the `fork` and the `local clone`. 
 
-     HINT: When forking a repository, it can sometimes be an advantage to give your 
-     personal fork a distinct name derived from the central repository, e.g. 
-     "BLOM-<github user name>", to distinguish the fork from the upstream source.
+__HINT:__ _Rename your fork_ 
+
+     When forking a repository, it can sometimes be an advantage to 
+     give your personal fork a distinct name derived from the central 
+     repository, e.g. "BLOM-<github user name>", to distinguish the 
+     fork from the upstream source.
 
 
 ## Working with a fork (origin) and central repository (upstream)
@@ -46,3 +49,19 @@ Now you should be able to see the main repository as well
      origin	https://github.com/<personal gitHub account>/<BLOM-fork-name>.git (push)
      upstream	https://github.com/NorESMhub/BLOM.git (fetch)
      upstream	https://github.com/NorESMhub/BLOM.git (push)
+
+
+### Create a new feature branch, and create pull request
+- Create and checkout `new_feature` branch in local clone
+> $ git checkout -b new_feature
+- After making changes and committing to `new_feature`, push changes to `origin` (BLOM fork)
+> $ git push origin new_feature
+- In BLOM fork, create pull request from `new_feature` branch to BLOM repository (`master` by default, or select an appropriate feature branch if it already exist.
+
+__HINT:__ _Why not merge `new_feature` with `master` in local clone or fork?_
+
+    This will cause your local/fork `master` branch to diverge from upstream.
+    You should aim to keep an identical history for local/fork branches that 
+    exist in the upstream repository. If you get conflicts when doing the 
+    pull request, try to update your local clone repository form upstream, 
+    and apply fixes to the `new_feature` branch that removes the conflict.
