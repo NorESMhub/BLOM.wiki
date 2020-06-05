@@ -16,6 +16,8 @@ We welcome contributions to the BLOM/iHAMOCC model system, including bug reports
 
 Please refer to the [gitHub help pages](https://help.github.com/en/github) for instructions on how to create [issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue), [fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) or [clone](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) a repository, and create a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request).
 
+Please review and follow the [coding guidelines](https://github.com/NorESMhub/BLOM/blob/master/doc/coding-guidelines.rst) for BLOM/iHAMOCC when contributing to the repository.
+
 
 ## Forking workflow
 Developers should mainly use a forking workflow for contributions to BLOM/iHAMOCC, as this encourages regular code review of all changes. The forking layout we aim for is described in this [coderefienry](https://coderefinery.github.io/git-collaborative/03-distributed/) instruction page. Contributors are strongly encouraged to read through these instructions, and note in particular the respective roles of the `central repository`, the `fork` and the `local clone`. 
@@ -83,3 +85,7 @@ __HINT:__ _Why not update fork from upstream directly?_
      a bad idea. The pull request will create a separate merge commit that exist 
      only on the fork, hence the fork history will diverge from upstream, and
      you will get a message that the fork is ahead of the upstream by 1 commit.
+
+
+#### HELP! My local clone/fork has diverged from upstream. How do I fix it?
+
