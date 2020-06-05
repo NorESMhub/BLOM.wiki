@@ -1,4 +1,4 @@
-# Maintainers' corner
+# Welcome to BLOM maintainers' corner
 
 Some guidelines for maintainers of the BLOM repository.
 
