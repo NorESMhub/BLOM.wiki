@@ -106,6 +106,8 @@ In this case you need to force the push to `origin` (BLOM fork) since you are re
 ### Resolve conflicts in local clones
 It is usually best to resolve any conflicts in the local clone before pushing to `origin` and committing a pull request. The pull request should give feedback if the merging to upstream can be done without conflicts.
 
+- A [coderefinery tutorial](https://coderefinery.github.io/git-intro/08-conflicts/) on how to deal with conflicts.
+
 
 ## Deleting branches after merging with upstream
 After a pull request has been accepted and merged, you will sometimes get the option to delete the branch used for the pull request. Deleting merged branches is safe, the commit history will be preserved, only the branch label will be removed. This may be a good option for single issue feature branches, e.g. bug fixes, but may not be appropriate in all cases.
