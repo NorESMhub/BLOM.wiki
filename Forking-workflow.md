@@ -32,7 +32,7 @@ Now you should be able to see the main repository as well
      upstream	https://github.com/NorESMhub/BLOM.git (push)
 
 
-### Create a new feature branch, and create pull request
+## Create a new feature branch, and create pull request
 - Create and checkout `new_feature` branch in local clone
 > $ git checkout -b new_feature
 - After making changes and committing to `new_feature`, push changes to `origin` (BLOM fork)
@@ -48,7 +48,7 @@ __HINT:__ _Why not merge `new_feature` with `master` in local clone or fork?_
     and apply fixes to the `new_feature` branch that removes the conflict.
 
 
-### Update your local clone and fork from upstream
+## Update your local clone and fork from upstream
 - Fetch all changes from upstream
 > $ git fetch upstream
 - Update your local branch, e.g. `master`, from upstream. If you follow the advice in the previous point, your `master` branch should always be clean and not contain commits other than those from upstream.
@@ -66,7 +66,7 @@ __HINT:__ _Why not update fork from upstream directly?_
      you will get a message that the fork is ahead of the upstream by 1 commit.
 
 
-#### HELP! My local clone/fork has diverged from upstream. How do I fix it?
+### HELP! My local clone/fork has diverged from upstream. How do I fix it?
 Sometimes you may commit to the wrong branch by accident, or commit several changes to a branch that you later realize should be clean. How can you recover a clean state?
 1. Undo last commits in local clone, reset to commit with checksum SHA, but __keep changes in files__ from deleted commits
 > $ git reset SHA
@@ -81,7 +81,7 @@ Sometimes you may commit to the wrong branch by accident, or commit several chan
 More git reset options are discussed in this [blog post](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/) about undoing git mistakes.
 
 
-### Dealing with conflicts in pull requests
+## Dealing with conflicts in pull requests
 
 
 ### Use `git rebase` on local feature branches to avoid/resolve conflicts
