@@ -37,7 +37,7 @@ should produce an output
 
 Make your local clone aware of changes in the central repository (upstream) by running
 
-> git remote add upstream https://github.com/NorESMhub/BLOM.git
+> $ git remote add upstream https://github.com/NorESMhub/BLOM.git
 
 Now you should be able to see the main repository as well
 
