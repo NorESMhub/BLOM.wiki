@@ -65,3 +65,21 @@ __HINT:__ _Why not merge `new_feature` with `master` in local clone or fork?_
     exist in the upstream repository. If you get conflicts when doing the 
     pull request, try to update your local clone repository form upstream, 
     and apply fixes to the `new_feature` branch that removes the conflict.
+
+
+### Update your local clone and fork from upstream
+- Fetch all changes from upstream
+> $ git fetch upstream
+- Update your local branch, e.g. `master`, from upstream. If you follow the advice in the previous point, your `master` branch should always be clean and not contain commits other than those from upstream.
+> $ git checkout master
+> $ git merge upstream/master
+- Now push changes to your fork (again, assuming fork branches are clean)
+> $ git push origin master
+
+__HINT:__ _Why not update fork from upstream directly?_
+
+     In principle it is possible to pull changes from upstream to a fork in 
+     gitHub, by doing a "reverse" pull request. However, this is almost always
+     a bad idea. The pull request will create a separate merge commit that exist 
+     only on the fork, hence the fork history will diverge from upstream, and
+     you will get a message that the fork is ahead of the upstream by 1 commit.
