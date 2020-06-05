@@ -73,7 +73,7 @@ __HINT:__ _Why not merge `new_feature` with `master` in local clone or fork?_
 - Fetch all changes from upstream
 > $ git fetch upstream
 - Update your local branch, e.g. `master`, from upstream. If you follow the advice in the previous point, your `master` branch should always be clean and not contain commits other than those from upstream.
-> $ git checkout master
+> $ git checkout master<br>
 > $ git merge upstream/master
 - Now push changes to your fork (again, assuming fork branches are clean)
 > $ git push origin master
@@ -89,9 +89,9 @@ __HINT:__ _Why not update fork from upstream directly?_
 
 #### HELP! My local clone/fork has diverged from upstream. How do I fix it?
 Sometimes you may commit to the wrong branch by accident, or commit several changes to a branch that you later realize should be clean. How can you recover a clean state?
-1. Undo last commits in local clone, reset to commit with checksum SHA, but _keep changes_ on disk
+1. Undo last commits in local clone, reset to commit with checksum SHA, but __keep changes in files__ from deleted commits
 > $ git reset SHA
-2. Undo last commits in local clone, reset to commit with checksum SHA, and _remove changes_ from disk
+2. Undo last commits in local clone, reset to commit with checksum SHA, and __delete changes in files__ from deleted commits
 > $ git reset --hard SHA
 3. Local clone and fork has diverged from upstream in a bad way. Force branches to reset from upstream. __Deletes local changes__.
 > $ git fetch upstream<br>
@@ -99,5 +99,13 @@ Sometimes you may commit to the wrong branch by accident, or commit several chan
 > $ git reset --hard upstream/master<br>
 > $ git push origin master --force
 
-
 More git reset options are discussed in this [blog post](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/) about undoing git mistakes.
+
+
+### Dealing with conflicts in pull requests
+
+
+### Use `git rebase` on local feature branches to avoid/resolve conflicts
+The [`git rebase`](https://help.github.com/en/github/using-git/about-git-rebase) command allows changing of the branch point for a branch relative to its base. This is done by reapplying a series of changes from a branch to a different base, and reset the HEAD of that branch to the result.
+
+__WARNING:__ `git rebase` changes the commit history. Do not use `git rebase` on a repository that is shared among multiple users!
