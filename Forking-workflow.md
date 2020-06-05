@@ -36,7 +36,8 @@ Now you should be able to see the main repository as well
 - Create and checkout `new_feature` branch in local clone
 > $ git checkout -b new_feature
 - After making changes and committing to `new_feature`, push changes to `origin` (BLOM fork)
-> $ git push origin new_feature
+> $ git push -u origin new_feature
+- The '-u' flag is only needed when pushing a new branch to `origin`. When the branch is present in `origin`, any further changes can be pushed by `git push` from the `new_feature` branch.
 - In BLOM fork, create pull request from `new_feature` branch to BLOM repository (`master` by default, or select an appropriate feature branch if it already exist.
 
 __HINT:__ _Why not merge `new_feature` with `master` in local clone or fork?_
@@ -81,10 +82,40 @@ Sometimes you may commit to the wrong branch by accident, or commit several chan
 More git reset options are discussed in this [blog post](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/) about undoing git mistakes.
 
 
-## Dealing with conflicts in pull requests
+## Merge or rebase your feature branches, and deal with conflicts
+Git provides two main options for integrating changes between branches, [merging](https://git-scm.com/book/en/v2/ch00/_basic_merging) and [reabasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing).
 
+### Update a feature branch from `master` by merging (the messy but safe way)
+Assuming that you have just updated your local clone from `upstream/master`, and want to _merge_ changes to your feature branch.
+> $ git checkout new_feature<br>
+> $ git merge master<br>
+> $ git push origin new_feature
 
-### Use `git rebase` on local feature branches to avoid/resolve conflicts
+### Update a feature branch from `master` by remerging (the clean but dangerous way)
 The [`git rebase`](https://help.github.com/en/github/using-git/about-git-rebase) command allows changing of the branch point for a branch relative to its base. This is done by reapplying a series of changes from a branch to a different base, and reset the HEAD of that branch to the result.
 
 __WARNING:__ `git rebase` changes the commit history. Do not use `git rebase` on a repository that is shared among multiple users!
+
+Assuming that you have just updated your local clone from `upstream/master`, and want to _rebase_ changes to your feature branch.
+> $ git checkout new_feature<br>
+> $ git rebase master<br>
+> $ git push --force origin new_feature
+
+In this case you need to force the push to `origin` (BLOM fork) since you are re-writing the commit history on the remote side. __Only use `rebase` and `push --force` with forks that you do not share with others, as this will break history for any other clones of the fork than the one that you have pushed from.__
+
+### Resolve conflicts in local clones
+It is usually best to resolve any conflicts in the local clone before pushing to `origin` and committing a pull request. The pull request should give feedback if the merging to upstream can be done without conflicts.
+
+
+## Deleting branches after merging with upstream
+After a pull request has been accepted and merged, you will sometimes get the option to delete the branch used for the pull request. Deleting merged branches is safe, the commit history will be preserved, only the branch label will be removed. This may be a good option for single issue feature branches, e.g. bug fixes, but may not be appropriate in all cases.
+
+If you decide to delete the branch, this will only affect the `origin` (BLOM fork), not the local clone. To update the clone, do
+> $ git fetch upstream<br>
+> $ git checkout master<br>
+> $ git merge upstream/master<br>
+> $ git branch -d new_feature<br>
+> $ git fetch -p<br>
+> $ git push
+
+The '-p' (prune) flag in fetch removes any remote-tracking references that no longer exist on the remote.
