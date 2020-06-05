@@ -1,0 +1,11 @@
+# Maintainers' corner
+
+Some guidelines for maintainers of the BLOM repository.
+
+
+## How to handle issues
+
+
+## How to handle pull requests
+To merge, squash or rebase?
+- 
