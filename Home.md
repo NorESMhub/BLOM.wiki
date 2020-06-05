@@ -14,7 +14,7 @@ We welcome contributions to the BLOM/iHAMOCC model system, including bug reports
    - Check that the pull request does not create conflicts. In case of conflicts, try to fix this in the pull request, or ask a maintainer for advice.
    - Changes to the `master` branch should be reviewed by at least one of the maintainers (other than the one submitting the pull request)
 
-Please refer to the [gitHub help pages](https://help.github.com/en/github) for instructions on how to create [issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue), [fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) or [clone](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) a repository, and create a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request).
+Please refer to the [gitHub help pages](https://help.github.com/en/github) for instructions on how to create [issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue), how to [fork](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) or [clone](https://help.github.com/en/github/creating-cloning-and-archiving-repositories/cloning-a-repository) a repository, and how to create a [pull request](https://help.github.com/en/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request).
 
 Please review and follow the [coding guidelines](https://github.com/NorESMhub/BLOM/blob/master/doc/coding-guidelines.rst) for BLOM/iHAMOCC when contributing to the repository.
 
@@ -88,4 +88,16 @@ __HINT:__ _Why not update fork from upstream directly?_
 
 
 #### HELP! My local clone/fork has diverged from upstream. How do I fix it?
+Sometimes you may commit to the wrong branch by accident, or commit several changes to a branch that you later realize should be clean. How can you recover a clean state?
+1. Undo last commits in local clone, reset to commit with checksum SHA, but _keep changes_ on disk
+> $ git reset SHA
+2. Undo last commits in local clone, reset to commit with checksum SHA, and _remove changes_ from disk
+> $ git reset --hard SHA
+3. Local clone and fork has diverged from upstream in a bad way. Force branches to reset from upstream. __Deletes local changes__.
+> $ git fetch upstream<br>
+> $ git checkout master<br>
+> $ git reset --hard upstream/master<br>
+> $ git push origin master --force
 
+
+More git reset options are discussed in this [blog post](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/) about undoing git mistakes.
