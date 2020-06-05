@@ -120,4 +120,4 @@ If you decide to delete the branch, this will only affect the `origin` (BLOM for
 > $ git fetch -p<br>
 > $ git push
 
-The '-p' (prune) flag in fetch removes any remote-tracking references that no longer exist on the remote.
+The '-p' (prune) flag in fetch removes any remote-tracking references that no longer exist on the remote. The last `git push` is needed to update the `master` branch on `origin`, as this is not done as part of the pull request.
