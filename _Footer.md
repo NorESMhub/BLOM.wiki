@@ -1,0 +1,1 @@
+BLOM wiki, Copyright &copy; 2020 BLOM development team
