@@ -1,1 +1,1 @@
-BLOM wiki, Copyright &copy; 2020 BLOM development team
+BLOM wiki, Copyright &copy; 2020 The NorESM developers group
