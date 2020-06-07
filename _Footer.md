@@ -1,1 +1,1 @@
-BLOM wiki, Copyright &copy; 2020 The NorESM developers group
+BLOM wiki, Copyright &copy; 2020 Tomas Torsvik (Tomas.Torsvik@uib.no). This documentation is licensed under a ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.
