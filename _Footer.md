@@ -1,1 +1,1 @@
-BLOM wiki, Copyright &copy; 2020 The BLOM development team. This documentation is licensed under a ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.
+BLOM wiki, Copyright &copy; 2020 [The BLOM development team](https://github.com/orgs/NorESMhub/teams/blom-core). This documentation is licensed under a ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.
