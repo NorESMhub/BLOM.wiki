@@ -4,6 +4,7 @@ __Table of contents__
 - [Forking workflow](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow)
   + [Working with fork & central repository](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#working-with-a-fork-origin-and-central-repository-upstream)
   + [Create new feature](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#create-a-new-feature-branch-and-create-pull-request)
+  + [Checkout existing feature](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#create-a-local-branch-that-tracks-an-existing-remote-branch)
   + [Update local clone](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#update-your-local-clone-and-fork-from-upstream)
   + [Merge, rebase & conflicts](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#merge-or-rebase-your-feature-branches-and-deal-with-conflicts)
   + [Delete merged branches](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#deleting-branches-after-merging-with-upstream)
