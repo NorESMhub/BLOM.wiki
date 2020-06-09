@@ -48,6 +48,13 @@ __HINT:__ _Why not merge `new_feature` with `master` in local clone or fork?_
     pull request, try to update your local clone repository form upstream, 
     and apply fixes to the `new_feature` branch that removes the conflict.
 
+## Create a local branch that tracks an existing remote branch
+Sometimes the feature branch you want to work on already exist on the remote side (`origin` or `upstream`)
+- Create a local branch that tracks changes in an existing remote branch (2 methods): keep name `existing_feature` locally, or change name to `mybranch` locally
+> $ git checkout --track origin/existing_feature<br>
+> $ git checkout -b mybranch origin/existing_feature  
+- Normally you do not wish to track upstream in this way, as you should not push directly to upstream but use pull requests. To check out an existing upstream branch without tracking
+> $ git checkout --no-track upstream/existing_feature
 
 ## Update your local clone and fork from upstream
 - Fetch all changes from upstream
