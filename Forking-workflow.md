@@ -6,10 +6,11 @@ __HINT:__ _Rename your fork_
      When forking a repository, it can sometimes be an advantage to 
      give your personal fork a distinct name derived from the central 
      repository, e.g. "BLOM-<github user name>", to distinguish the 
-     fork from the upstream source. HOWTO: In your personal BLOM fork,
-     open the "Settings" tab, and change entry in "Repository name".
-     NOTE: This will change the URL of your fork, so do this before 
-     you create a local clone. 
+     fork from the upstream source. 
+     HOWTO: In your personal BLOM fork, open the "Settings" tab, 
+            and change entry in "Repository name".
+     NOTE:  This will change the URL of your fork, so do this before 
+            you create a local clone. 
 
 
 ## Working with a fork (origin) and central repository (upstream)
