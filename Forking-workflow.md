@@ -94,7 +94,7 @@ More git reset options are discussed in this [blog post](https://github.blog/201
 
 
 ## Merge or rebase your feature branches, and deal with conflicts
-Git provides two main options for integrating changes between branches, [merging](https://git-scm.com/book/en/v2/ch00/_basic_merging) and [reabasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing).
+Git provides two main options for integrating changes between branches, [merging](https://git-scm.com/book/en/v2/ch00/_basic_merging) and [rebasing](https://git-scm.com/book/en/v2/Git-Branching-Rebasing).
 
 ### Update a feature branch from `master` by merging (the messy but safe way)
 Assuming that you have just updated your local clone from `upstream/master`, and want to _merge_ changes to your feature branch.
