@@ -88,11 +88,15 @@ Sometimes you may commit to the wrong branch by accident, or commit several chan
 > $ git reset SHA
 2. Undo last commits in local clone, reset to commit with checksum SHA, and __delete changes in files__ from deleted commits
 > $ git reset --hard SHA
-3. Local clone and fork has diverged from upstream in a bad way. Force branches to reset from upstream. __Deletes local changes__.
+3. Local clone and fork has diverged from _upstream_ in a bad way. Force branches to reset from _upstream_. __Deletes local changes__.
 > $ git fetch upstream<br>
 > $ git checkout master<br>
 > $ git reset --hard upstream/master<br>
 > $ git push origin master --force
+4. Reset `master` to _upstream_, but keep your local changes in a `new_feature` branch.
+- First create a `new_feature` branch (see earlier section) from your local `master` branch that has diverged from _upstream_, and push this to _origin_.
+- Then do a hard reset on `master` (see #3). You should now have `master` synced with _upstream_ and your local changes in `new_feature` branching off `master` at their point of divergence in history.
+- (optional) Merge changes from `master` to `new_feature`, or rebase `new_feature` on top of `master` (see below)
 
 More git reset options are discussed in this [blog post](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/) about undoing git mistakes.
 
