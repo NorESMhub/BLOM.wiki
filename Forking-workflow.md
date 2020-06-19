@@ -63,9 +63,11 @@ Sometimes the feature branch you want to work on already exist on the remote sid
 > $ git checkout --no-track upstream/existing_feature
 
 ## Update your local clone and fork from upstream
+If you follow the advice to always commit your work in local feature branches, your `master` branch should remain clean and not contain commits other than those from upstream. In this case the "merge" should automatically be "-fast-forward". Otherwise, a separate "merge commit" will be created when you update your local branch. 
+
 - Fetch all changes from upstream
 > $ git fetch upstream
-- Update your local branch, e.g. `master`, from upstream. If you follow the advice in the previous point, your `master` branch should always be clean and not contain commits other than those from upstream.
+- Update your local branch, e.g. `master`, from upstream.
 > $ git checkout master<br>
 > $ git merge upstream/master
 - Now push changes to your fork (again, assuming fork branches are clean)
