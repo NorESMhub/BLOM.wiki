@@ -1,5 +1,5 @@
 ## Forking workflow - general introduction
-Developers should mainly use a forking workflow for contributions to BLOM/iHAMOCC, as this encourages regular code review of all changes. The forking layout we aim for is described in this [coderefienry](https://coderefinery.github.io/git-collaborative/03-distributed/) instruction page. Contributors are strongly encouraged to read through these instructions, and note in particular the respective roles of the `central repository`, the `fork` and the `local clone`. 
+Developers should mainly use a forking workflow for contributions to BLOM/iHAMOCC, as this encourages regular code review of all changes. The forking layout we aim for is described in [this coderefienry instruction page](https://coderefinery.github.io/git-collaborative/03-distributed/). Contributors are strongly encouraged to read through these instructions, and note in particular the respective roles of the `central repository`, the `fork` and the `local clone`. 
 
 __HINT:__ _Rename your fork_ 
 
