@@ -98,7 +98,7 @@ Sometimes you may commit to the wrong branch by accident, or commit several chan
 - Then do a hard reset on `master` (see #3). You should now have `master` synced with `upstream/master` and your local changes in `new_feature` branching off `master` at their point of divergence in history.
 - (optional) Merge changes from `master` to `new_feature`, or rebase `new_feature` on top of `master` (see below)
 
-More git reset options are discussed in this [blog post](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/) about undoing git mistakes.
+More git reset options are discussed in [this blog post](https://github.blog/2015-06-08-how-to-undo-almost-anything-with-git/) about undoing git mistakes.
 
 
 ## Merge or rebase your feature branches, and deal with conflicts
