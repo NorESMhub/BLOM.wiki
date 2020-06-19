@@ -48,9 +48,11 @@ __HINT:__ _Why not merge `new_feature` with `master` in local clone or fork?_
 
     This will cause your local/fork `master` branch to diverge from upstream.
     You should aim to keep an identical history for local/fork branches that 
-    exist in the upstream repository. If you get conflicts when doing the 
-    pull request, try to update your local clone repository from upstream, 
-    and apply fixes to the `new_feature` branch that removes the conflict.
+    exist in the upstream repository, as this will allow you to do a 
+    "fast-forward" merge with upstream without creating a new merge commit
+    (see next section). If you get conflicts when doing the pull request, 
+    try to update your local clone repository from upstream, and apply fixes 
+    to the `new_feature` branch that removes the conflict.
 
 ## Create a local branch that tracks an existing remote branch
 Sometimes the feature branch you want to work on already exist on the remote side (`origin` or `upstream`)
