@@ -73,7 +73,7 @@ If you follow the advice to always commit your work in local feature branches, y
 - Now push changes to your fork (again, assuming fork branches are clean)
 > $ git push origin master
 
-__HINT:__ _Why not update fork from upstream directly?_
+__HINT:__ _Why not update the gitHub fork from upstream directly?_
 
      In principle it is possible to pull changes from upstream to a fork in 
      gitHub, by doing a "reverse" pull request. However, this is almost always
