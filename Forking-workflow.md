@@ -42,7 +42,7 @@ Now you should be able to see the main repository as well
 - After making changes and committing to `new_feature`, push changes to `origin` (BLOM fork)
 > $ git push -u origin new_feature
 - The '-u' flag is only needed when pushing a new branch to `origin`. When the branch is present in `origin`, any further changes can be pushed by `git push` from the `new_feature` branch.
-- In BLOM fork, create pull request from `new_feature` branch to BLOM repository (`master` by default, or select an appropriate feature branch if it already exist.
+- In BLOM fork, create pull request from `new_feature` branch to BLOM repository (`master` by default, or select an appropriate feature branch if it already exist).
 
 __HINT:__ _Why not merge `new_feature` with `master` in local clone or fork?_
 
