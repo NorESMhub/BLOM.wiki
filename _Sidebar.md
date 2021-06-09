@@ -8,4 +8,5 @@ __Table of contents__
   + [Update local clone](https://github.com/NorESMhub/BLOM/wiki/Fork-based-workflow#update-your-local-clone-and-fork-from-upstream)
   + [Merge, rebase & conflicts](https://github.com/NorESMhub/BLOM/wiki/Fork-based-workflow#merge-or-rebase-your-feature-branches-and-deal-with-conflicts)
   + [Delete merged branches](https://github.com/NorESMhub/BLOM/wiki/Fork-based-workflow#deleting-branches-after-merging-with-upstream)
+- [Run BLOM/iHAMOCC stand alone](https://github.com/NorESMhub/BLOM/wiki/Run-BLOM-iHAMOCC-stand-alone)
 - [Maintainers corner](https://github.com/NorESMhub/BLOM/wiki/Maintainers-corner)
