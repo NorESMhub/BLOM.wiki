@@ -9,4 +9,5 @@ __Table of contents__
   + [Merge, rebase & conflicts](https://github.com/NorESMhub/BLOM/wiki/Fork-based-workflow#merge-or-rebase-your-feature-branches-and-deal-with-conflicts)
   + [Delete merged branches](https://github.com/NorESMhub/BLOM/wiki/Fork-based-workflow#deleting-branches-after-merging-with-upstream)
 - [Run BLOM/iHAMOCC stand alone](https://github.com/NorESMhub/BLOM/wiki/Run-BLOM-iHAMOCC-stand-alone)
+- [BLOM/iHAMOCC test cases](https://github.com/NorESMhub/BLOM/wiki/BLOM-iHAMOCC-test-cases)
 - [Maintainers corner](https://github.com/NorESMhub/BLOM/wiki/Maintainers-corner)
