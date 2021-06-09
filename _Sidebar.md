@@ -1,7 +1,7 @@
 __Table of contents__
 - [HOME](https://github.com/NorESMhub/BLOM/wiki)
   + [Contributing to BLOM/iHAMOCC](https://github.com/NorESMhub/BLOM/wiki#contributing-to-blomihamocc)
-- [Fork-based workflow](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow)
+- [Fork-based workflow](https://github.com/NorESMhub/BLOM/wiki/Fork-based-workflow)
   + [Working with fork & central repository](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#working-with-a-fork-origin-and-central-repository-upstream)
   + [Create new feature](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#create-a-new-feature-branch-and-create-pull-request)
   + [Checkout existing feature](https://github.com/NorESMhub/BLOM/wiki/Forking-workflow#create-a-local-branch-that-tracks-an-existing-remote-branch)
