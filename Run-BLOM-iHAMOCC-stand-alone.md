@@ -28,7 +28,7 @@ $ meson compile -C builddir
 
 The same configuration when setting up would be
 ```bash
-$ meson setup builddir --buildtype=debugoptimized -D mpi=true -D parallle_netcdf=true
+$ meson setup builddir --buildtype=debugoptimized -D mpi=true -D parallel_netcdf=true
 $ meson compile -C builddir
 ```
 
