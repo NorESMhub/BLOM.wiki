@@ -1,4 +1,17 @@
-BLOM/iHAMOCC is mainly used as a component in the NorESM system, but can also run as a stand alone ocean model. 
+BLOM/iHAMOCC is mainly used as a component in the NorESM system, but can also run as a
+stand alone ocean model. We distinguish between three different configurations:
+- **NorESM config, fully coupled:** This is the standard configurations for most NorESM
+  experiments, with active model components for ocean, atmosphere and land.
+- **NorESM config, stand alone:** This configuration makes use of the NorESM coupling
+  and build system, but with only BLOM/iHAMOCC and CICE as active model components, making
+  use of reanalysis data to represent input from other domains. This is the configuration
+  used for OMIP-type experiments.
+- **stand alone, uncoupled:** Only BLOM/iHAMOCC, without using the NorESM coupling 
+  and build system.
+
+Please refer to [NorESM documentation](https://noresm-docs.readthedocs.io/en/latest/) for
+information on how to build and run BLOM/iHAMOCC with NorESM. The following is documentation
+for building and running BLOM/iHAMOCC in a stand alone, uncoupled configuration.
 
 ### Building the code with meson
 When compiling BLOM with NorESM, the NorESM build system should be used. A stand-alone
