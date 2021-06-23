@@ -67,11 +67,14 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## Atmospheric boundary layer
 
 ## Sediments and pore water
-* [mo_sedmnt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_sedmnt.F90)
-* [bodensed.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/bodensed.F90)
-* [dipowa.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/dipowa.F90)
-* [powach.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powach.F90)
-* [powadi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powadi.F90)
+* [mo_sedmnt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_sedmnt.F90) :: Sediment declaration and memory allocation
+  * *mo_sedmnt* (module)
+  * *alloc_mem_sedmnt* (public subroutine)
+* [bodensed.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/bodensed.F90) :: Set up of sediment layer
+* [powach.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powach.F90) :: Main sediment routine - update sediment and pore water fluxes
+* [powadi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powadi.F90) :: Sediment pore water vertical diffusion with simultaneous dissolution.
+* [dipowa.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/dipowa.F90) :: Calculate vertical diffusion of sediment pore water properties and diffusive flux through the ocean/sediment interface.
+* [sedshi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/sedshi.F90) :: Shift solid sediment layer downwards, if layer is full.
 
 ## River input
 * [mo_riverinpt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_riverinpt.F90) :: Routines for reading and applying riverine nutrient and carbon input data
