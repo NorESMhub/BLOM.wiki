@@ -21,9 +21,25 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
 * **hamocc_step.F** :: HAMOCC time step when coupled to BLOM.
 
 ### Support for iHAMOCC restart files
-
 The ability to write and read restart files also depend partly on the BLOM structure, hence the support for iHAMOCC restart files also reference some BLOM modules directly.
 
 * **aufr_bgc.F90** :: Read restart data to continue an interrupted integration.
 * **aufw_bgc.F90** :: Write restart data for continuation of interrupted integration.
 * **restart_hamoccwt.F** :: Wrapper for aufw_bgc subroutine, called from external tracer routine *restart_trcwt*.
+
+## iHAMOCC main routine
+* **hamocc4bcm** :: Main routine for iHAMOCC
+
+The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, and runs through the following steps:
+1. Increment BGC time step counter for run (*ldtrunbgc*) and for experiment (*ldtbgc*).
+2. *call set_vgrid* :: Calculate variables with respect to current vertical grid
+3. *strahl* :: Update net solar radiation
+4. *atm* :: Update atmospheric CO2 [optional: PROGCO2, DIAGCO2]
+5. *call get_cfc* :: Update atmospheric CFC [optional: CFC]
+6. *call ocprod* :: Update biological production, remineralisation and particle sinking.
+7. Set minimum *ocetra* values to zero.
+8. *call cyano* :: Nitrogen fixation by cyano bacteria, followed by remineralisation and nitrification.
+9. *call carcham* :: Inorganic carbon cycle.
+10. *call n_deposition* :: Apply nitrogen deposition to the top-most model layer
+11. *call riverinpt* :: Apply riverine input to oceanic tracer fields
+12. *call update_boxatm* :: Update atmospheric pCO2 [optional: BOXATM]
