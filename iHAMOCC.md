@@ -43,3 +43,8 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 10. *call n_deposition* :: Apply nitrogen deposition to the top-most model layer
 11. *call riverinpt* :: Apply riverine input to oceanic tracer fields
 12. *call update_boxatm* :: Update atmospheric pCO2 [optional: BOXATM]
+13. *call preftrc* :: Update preformed tracers
+14. *call powach* :: Update sediment deposition [optional: SEDBYPASS]
+15. *call sedshi* :: Once per day, shift sediments [optional: SEDBYPASS]
+16. *pflxco2* :: Pass CO2 flux, convert from [kmol / m^2] to [kg / m^2 / s].
+17. *pflxdms* :: Pass DMS flux, convert from [kmol / m^2] to [kg / m^2 / s].
