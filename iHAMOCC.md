@@ -23,9 +23,9 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
 ### Support for iHAMOCC restart files
 The ability to write and read restart files also depend partly on the BLOM structure, hence the support for iHAMOCC restart files also reference some BLOM modules directly.
 
-* **aufr_bgc.F90** :: Read restart data to continue an interrupted integration.
-* **aufw_bgc.F90** :: Write restart data for continuation of interrupted integration.
-* **restart_hamoccwt.F** :: Wrapper for aufw_bgc subroutine, called from external tracer routine *restart_trcwt*.
+* [aufr_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/aufr_bgc.F90) :: Read restart data to continue an interrupted integration.
+* [aufw_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/aufw_bgc.F90) :: Write restart data for continuation of interrupted integration.
+* [restart_hamoccwt.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/restart_hamoccwt.F) :: Wrapper for aufw_bgc subroutine, called from external tracer routine *restart_trcwt*.
 
 ## iHAMOCC main routine
 * **hamocc4bcm** :: Main routine for iHAMOCC
