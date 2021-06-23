@@ -11,3 +11,4 @@ __Table of contents__
 - [Run BLOM/iHAMOCC stand alone](https://github.com/NorESMhub/BLOM/wiki/Run-BLOM-iHAMOCC-stand-alone)
 - [BLOM/iHAMOCC test cases](https://github.com/NorESMhub/BLOM/wiki/BLOM-iHAMOCC-test-cases)
 - [Maintainers corner](https://github.com/NorESMhub/BLOM/wiki/Maintainers-corner)
+- [iHAMOCC](https://github.com/NorESMhub/BLOM/wiki/iHAMOCC)
