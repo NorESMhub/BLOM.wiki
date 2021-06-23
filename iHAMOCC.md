@@ -49,4 +49,4 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 16. *pflxco2* :: Pass CO2 flux, convert from [kmol / m^2] to [kg / m^2 / s].
 17. *pflxdms* :: Pass DMS flux, convert from [kmol / m^2] to [kg / m^2 / s].
 
-**NOTE:** Steps marked by [optional: <LABEL>] are turned on/off depending on value of preprocessor flag <LABEL>.
+**NOTE:** Steps marked by [optional: {*LABEL*}] are turned on/off depending on value of preprocessor flag {*LABEL*}.
