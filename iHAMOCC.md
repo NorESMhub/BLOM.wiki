@@ -3,7 +3,6 @@ The origin of iHAMOCC is the Hamburg ocean carbon cycle model (HAMOCC), original
 Although iHAMOCC is developed as a BGC component in the BLOM/iHAMOCC system, we still try to maintain a separation between BLOM and iHAMOCC source code, and a clean interface between the two. Hence, the core iHAMOCC code should not reference BLOM variables or parameters directly, but only those that have been defined for the BLOM/iHAMOCC interface.
 
 ## BLOM/iHAMOCC interface
-
 iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the BLOM routines for calculation of tracer advection and diffusion. 
 
 **NOTE:** Tracer fields in BLOM are defined with units [mol / kg] whereas tracer fields in iHAMOCC are defined with units [kmol / m^3]. It is therefore necessary to do a unit conversion when passing tracers between BLOM and iHAMOCC.
@@ -18,3 +17,10 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
 * hamocc_init.F :: HAMOCC intialization when coupled to BLOM.
 * hamocc_step.F :: HAMOCC time step when coupled to BLOM.
 
+### Support for iHAMOCC restart files
+
+The ability to write and read restart files also depend partly on the BLOM structure, hence the support for iHAMOCC restart files also reference some BLOM modules directly.
+
+* aufr_bgc.F90 :: Read restart data to continue an interrupted integration.
+* aufw_bgc.F90 :: Write restart data for continuation of interrupted integration.
+* restart_hamoccwt.F :: Wrapper for aufw_bgc subroutine, called from external tracer routine *restart_trcwt*.
