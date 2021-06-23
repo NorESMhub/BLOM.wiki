@@ -50,3 +50,13 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 17. *pflxdms* :: Pass DMS flux, convert from [kmol / m^2] to [kg / m^2 / s].
 
 **NOTE:** Steps marked by [optional: {*LABEL*}] are turned on/off depending on value of preprocessor flag {*LABEL*}.
+
+## General support routines
+* **mo_control_bgc.F90** :: Declaration of variables
+  * *mo_control_bgc* (module)
+* **beleg_parm.F90** :: Set BGC parameter values
+* **beleg_vars.F90** :: Set initial values for BGC variables
+
+## Tracer specific routines
+* **mo_param1_bgc.F90** :: Define indices for tracer arrays
+  * *mo_param1_bgc* (module)
