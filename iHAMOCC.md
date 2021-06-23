@@ -67,6 +67,11 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## Atmospheric boundary layer
 
 ## Sediments and pore water
+* [mo_sedmnt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_sedmnt.F90)
+* [bodensed.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/bodensed.F90)
+* [dipowa.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/dipowa.F90)
+* [powach.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powach.F90)
+* [powadi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powadi.F90)
 
 ## River input
 * [mo_riverinpt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_riverinpt.F90) :: Routines for reading and applying riverine nutrient and carbon input data
