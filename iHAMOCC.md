@@ -7,7 +7,7 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
 
 **NOTE:** Tracer fields in BLOM are defined with units [mol / kg] whereas tracer fields in iHAMOCC are defined with units [kmol / m^3]. It is therefore necessary to do a unit conversion when passing tracers between BLOM and iHAMOCC.
 
-#### modules
+#### modules & subroutines
 * **mo_intfaceblom.F90** :: Declaration and memory allocation related to the BLOM-iHAMOCC interface. This includes 2-time-level copies of sediment and atmospheric fields.
   * *mo_intfaceblom* (module)
   * *alloc_mem_intfcblom* (public subroutine)
@@ -15,8 +15,6 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
   * *mo_vgrid* (module)
   * *set_vgrid* (public subroutine)
   * *alloc_mem_vgrid* (public subroutine)
-
-#### independent subroutines
 * **blom2hamocc.F** :: unit conversion, pass sediment and atmospheric fields from BLOM to iHAMOCC
 * **hamocc2blom.F** :: unit conversion, pass sediment and atmospheric dields from iHAMOCC to BLOM
 * **hamocc_init.F** :: HAMOCC intialization when coupled to BLOM.
