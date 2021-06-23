@@ -60,3 +60,18 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## Tracer specific routines
 * [mo_param1_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_param1_bgc.F90) :: Define indices for tracer arrays
   * *mo_param1_bgc* (module)
+* [trc_limitc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/trc_limitc.F) :: Remove negative tracer values
+
+## Ocean biogeochemistry
+
+## Atmospheric boundary layer
+
+## Sediments and pore water
+
+## River input
+* [mo_riverinpt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_riverinpt.F90) :: Routines for reading and applying riverine nutrient and carbon input data
+  * *mo_riverinpt* (module)
+  * *ini_riverinput* (public subroutine)
+  * *riverinpt* (public subroutine)
+
+## I/O routines
