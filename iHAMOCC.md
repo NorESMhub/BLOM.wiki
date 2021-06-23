@@ -28,7 +28,7 @@ The ability to write and read restart files also depend partly on the BLOM struc
 * [restart_hamoccwt.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/restart_hamoccwt.F) :: Wrapper for aufw_bgc subroutine, called from external tracer routine *restart_trcwt*.
 
 ## iHAMOCC main routine
-* **hamocc4bcm** :: Main routine for iHAMOCC
+* [hamocc4bcm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc4bcm.F90) :: Main routine for iHAMOCC
 
 The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, and runs through the following steps:
 1. Increment BGC time step counter for run (*ldtrunbgc*) and for experiment (*ldtbgc*).
@@ -52,11 +52,11 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 **NOTE:** Steps marked by [optional: {*LABEL*}] are turned on/off depending on value of preprocessor flag {*LABEL*}.
 
 ## General support routines
-* **mo_control_bgc.F90** :: Declaration of variables
+* [mo_control_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_control_bgc.F90) :: Declaration of variables
   * *mo_control_bgc* (module)
-* **beleg_parm.F90** :: Set BGC parameter values
-* **beleg_vars.F90** :: Set initial values for BGC variables
+* [beleg_parm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/beleg_parm.F90) :: Set BGC parameter values
+* [beleg_vars.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/beleg_vars.F90) :: Set initial values for BGC variables
 
 ## Tracer specific routines
-* **mo_param1_bgc.F90** :: Define indices for tracer arrays
+* [mo_param1_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_param1_bgc.F90) :: Define indices for tracer arrays
   * *mo_param1_bgc* (module)
