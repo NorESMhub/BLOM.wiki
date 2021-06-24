@@ -54,7 +54,7 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## General support routines
 * [mo_chemcon.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_chemcon.F90) :: Parameter definitions for chemical formulas
   * *mo_chemcon* (module)
-* [mo_control_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_control_bgc.F90) :: Declaration of variables
+* [mo_control_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_control_bgc.F90) :: Control variables for BGC modules.
   * *mo_control_bgc* (module)
 * [beleg_parm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/beleg_parm.F90) :: Set BGC parameter values
 * [beleg_vars.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/beleg_vars.F90) :: Set initial values for BGC variables
@@ -75,6 +75,11 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
   * *mo_fedep* (module)
   * *ini_fedep* (subroutine, public)
   * *get_fedep* (subroutine, public)
+* [mo_ndep.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_ndep.F90) :: Routines for reading and applying nitrogen deposition fluxes
+  * *mo_ndep* (module)
+  * *ini_ndep* (subroutine, public)
+  * *get_ndep* (subroutine, public)
+  * *n_deposition* (subroutine, public)
 * [carchm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm.F90) :: Inorganic carbon cycle.
 * [carchm_kequi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_kequi.F90) :: Calculate equilibrium constant for the carbonate system
 * [carchm_solve.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve.F90) :: Solve carbon chemistry.
