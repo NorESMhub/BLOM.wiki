@@ -156,15 +156,15 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 
 ## List of preprocessor flags
 * **AGG** :: Sinking and aggregation of phosphorous mass, opal and calcium carbonate. Alternative to **WLIN**.
-* **BOXATM** :: ??
+* **BOXATM** :: (??)
 * **cisonew** :: Turn on/off carbon isotopes
 * **CFC** :: Turn on/off CFC tracer
-* **DIAGCO2** ::
-* **DMSPH** ::
+* **DIAGCO2** :: Import diagnostic CO2 field from atmosphere(??). Alternative to **PROGCO2**.
+* **DMSPH** :: Turn on/off dms_ph calculation based on pi_ph. **NOT ACTIVATED** (calculation with pi_ph is commented out)
 * **FB_BGC_OCE** ::
 * **natDIC** ::
 * **PBGC_CK_TIMESTEP** ::
 * **PNETCDF** ::
-* **PROGCO2** ::
-* **sedbypass** :: Bypass sediment routines
-* **WLIN** :: Linear model for sinking particulate matter(??) Alternative to **AGG**.
+* **PROGCO2** :: Import prognostic CO2 field from atmosphere(??). Alternative to **DIAGCO2**.
+* **sedbypass** :: Bypass sediment routines.
+* **WLIN** :: Linear model for sinking particulate matter(??). Alternative to **AGG**.
