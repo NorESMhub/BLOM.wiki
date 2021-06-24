@@ -16,7 +16,7 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
   * *set_vgrid* (subroutine, public)
   * *alloc_mem_vgrid* (subroutine, public)
 * [blom2hamocc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/blom2hamocc.F) :: unit conversion, pass sediment and atmospheric fields from BLOM to iHAMOCC
-* [hamocc2blom.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc2blom.F) :: unit conversion, pass sediment and atmospheric dields from iHAMOCC to BLOM
+* [hamocc2blom.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc2blom.F) :: unit conversion, pass sediment and atmospheric fields from iHAMOCC to BLOM
 * [hamocc_init.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_init.F) :: HAMOCC intialization when coupled to BLOM.
 * [hamocc_step.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_step.F) :: HAMOCC time step when coupled to BLOM.
 
