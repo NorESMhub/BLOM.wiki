@@ -10,11 +10,11 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
 #### modules & subroutines
 * [mo_intfcblom.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_intfcblom.F90) :: Declaration and memory allocation related to the BLOM-iHAMOCC interface. This includes 2-time-level copies of sediment and atmospheric fields.
   * *mo_intfcblom* (module)
-  * *alloc_mem_intfcblom* (public subroutine)
+  * *alloc_mem_intfcblom* (subroutine, public)
 * [mo_vgrid.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_vgrid.F90) :: Declaration, memory allocation, and routines related to the vertical grid structure. These have to be recalculated every time step when iHAMOCC is coupled to BLOM.
   * *mo_vgrid* (module)
-  * *set_vgrid* (public subroutine)
-  * *alloc_mem_vgrid* (public subroutine)
+  * *set_vgrid* (subroutine, public)
+  * *alloc_mem_vgrid* (subroutine, public)
 * [blom2hamocc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/blom2hamocc.F) :: unit conversion, pass sediment and atmospheric fields from BLOM to iHAMOCC
 * [hamocc2blom.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc2blom.F) :: unit conversion, pass sediment and atmospheric dields from iHAMOCC to BLOM
 * [hamocc_init.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_init.F) :: HAMOCC intialization when coupled to BLOM.
@@ -67,19 +67,27 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## Ocean biogeochemistry
 * [mo_biomod.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_biomod.F90) :: Variables for marine biology.
   * *mo_biomod* (module)
-  * *alloc_mem_biomod* (public subroutine)
+  * *alloc_mem_biomod* (subroutine, public)
 * [mo_carbch.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_carbch.F90) :: Variables for inorganic carbon cycle.
   * *mo_carbch* (module)
-  * *alloc_mem_carbch* (public subroutine)
+  * *alloc_mem_carbch* (subroutine, public)
 * [mo_fedep.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_fedep.F90) :: Variables and routines for iron deposition
   * *mo_fedep* (module)
-  * *ini_fedep* (public subroutine)
-  * *get_fedep* (public subroutine)
+  * *ini_fedep* (subroutine, public)
+  * *get_fedep* (subroutine, public)
 * [carchm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm.F90) :: Inorganic carbon cycle.
 * [carchm_kequi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_kequi.F90) :: Calculate equilibrium constant for the carbonate system
 * [carchm_solve.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve.F90) :: Solve carbon chemistry.
 * [carchm_solve_DICsat.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve_DICsat.F90) :: Solve DICsat from TALK and pCO2.
 * [cyano.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/cyano.F90) ::  Nitrogen-fixation by cyano bacteria, followed by remineralisation and nitrification
+
+### Ocean BGC - initial conditions
+* [mo_Gdata_read.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_Gdata_read.F90) :: Routines for reading initial condition files for OMIP-BGC
+  * *mo_Gdata_read* (module)
+  * *set_Gdata* (subroutine, public)
+  * *clean_Gdata* (subroutine, public)
+  * *get_profile* (subroutine, public)
+  * *get_region* (funtion, public)
 * [get_pi_ph](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_pi_ph.F90) :: Read data for *pi_ph* variable (pre-industrial pH)
 
 ## Atmospheric boundary layer
@@ -88,7 +96,7 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## Sediments and pore water
 * [mo_sedmnt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_sedmnt.F90) :: Sediment declaration and memory allocation
   * *mo_sedmnt* (module)
-  * *alloc_mem_sedmnt* (public subroutine)
+  * *alloc_mem_sedmnt* (subroutine, public)
 * [bodensed.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/bodensed.F90) :: Set up of sediment layer
 * [powach.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powach.F90) :: Main sediment routine - update sediment and pore water fluxes
 * [powadi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powadi.F90) :: Sediment pore water vertical diffusion with simultaneous dissolution.
@@ -98,8 +106,8 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## River input
 * [mo_riverinpt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_riverinpt.F90) :: Routines for reading and applying riverine nutrient and carbon input data
   * *mo_riverinpt* (module)
-  * *ini_riverinput* (public subroutine)
-  * *riverinpt* (public subroutine)
+  * *ini_riverinput* (subroutine, public)
+  * *riverinpt* (subroutine, public)
 
 ## I/O routines
 * [mo_bgcmean.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_bgcmean.F90) :: Calculate mean values for BGC fields
