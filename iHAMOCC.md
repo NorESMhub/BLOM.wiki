@@ -25,6 +25,7 @@ The ability to write and read restart files also depend partly on the BLOM struc
 
 * [aufr_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/aufr_bgc.F90) :: Read restart data to continue an interrupted integration.
 * [aufw_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/aufw_bgc.F90) :: Write restart data for continuation of interrupted integration.
+* [netcdf_def_vardb.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/netcdf_def_vardb.F90) :: Define NetCDF variables
 * [restart_hamoccwt.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/restart_hamoccwt.F) :: Wrapper for aufw_bgc subroutine, called from external tracer routine *restart_trcwt*.
 
 ## iHAMOCC main routine
@@ -144,3 +145,6 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
   * *bgczlv* (subroutine, public)
 * [accfields.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/accfields.F90) ::  Accumulate fields for time-avaraged output and write output
 * [inventory_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/inventory_bgc.F90) :: calculate the BGC inventory.
+* [ncout_hamocc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/ncout_hamocc.F) :: output routine for HAMOCC diagnostic fields
+  * *ncwrt_bgc* (subroutine, public)
+  * *hamoccvardef* (subroutine, public)
