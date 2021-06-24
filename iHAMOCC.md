@@ -63,8 +63,15 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 * [trc_limitc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/trc_limitc.F) :: Remove negative tracer values
 
 ## Ocean biogeochemistry
+* [carchm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm.F90) :: Inorganic carbon cycle.
+* [carchm_kequi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_kequi.F90) :: Calculate equilibrium constant for the carbonate system
+* [carchm_solve.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve.F90) :: Solve carbon chemistry.
+* [carchm_solve_DICsat.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve_DICsat.F90) :: Solve DICsat from TALK and pCO2.
+* [cyano.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/cyano.F90) ::  Nitrogen-fixation by cyano bacteria, followed by remineralisation and nitrification
+* [get_pi_ph](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_pi_ph.F90) :: Read data for *pi_ph* variable (pre-industrial pH)
 
 ## Atmospheric boundary layer
+* [get_cfc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_cfc.F90) :: CFC concentration from data sets
 
 ## Sediments and pore water
 * [mo_sedmnt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_sedmnt.F90) :: Sediment declaration and memory allocation
@@ -83,3 +90,32 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
   * *riverinpt* (public subroutine)
 
 ## I/O routines
+* [mo_bgcmean.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_bgcmean.F90) :: Calculate mean values for BGC fields
+  * *mo_bgcmean* (module)
+  * *alloc_mem_bgcmean* (public subroutine)
+  * *inisrf* (public subroutine)
+  * *inilyr* (public subroutine)
+  * *inilvl* (public subroutine)
+  * *inisdm* (public subroutine)
+  * *inibur* (public subroutine)
+  * *accsrf* (public subroutine)
+  * *acclyr* (public subroutine)
+  * *acclvl* (public subroutine)
+  * *accsdm* (public subroutine)
+  * *accbur* (public subroutine)
+  * *finsrf* (public subroutine)
+  * *finlyr* (public subroutine)
+  * *wrtsrf* (public subroutine)
+  * *wrtlyr* (public subroutine)
+  * *wrtlvl* (public subroutine)
+  * *wrtsdm* (public subroutine)
+  * *wrtbur* (public subroutine)
+  * *logsrf* (public subroutine)
+  * *loglyr* (public subroutine)
+  * *loglvl* (public subroutine)
+  * *logsdm* (public subroutine)
+  * *msksrf* (public subroutine)
+  * *msklvl* (public subroutine)
+  * *bgczlv* (public subroutine)
+* [accfields.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/accfields.F90) ::  Accumulate fields for time-avaraged output and write output
+* [inventory_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/inventory_bgc.F90) :: calculate the BGC inventory.
