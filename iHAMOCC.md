@@ -153,3 +153,18 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
   * *hamoccvardef* (subroutine, public)
 * [read_netcdf_var.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/read_netcdf_var.F90) :: Reads a variable from a NETCDF file and distributes it to all PEs
 * [write_netcdf_var.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/write_netcdf_var.F90) :: Gathers a global variable from all PEs and writes it to a NETCDF file
+
+## List of preprocessor flags
+* **AGG** :: Sinking and aggregation of phosphorous mass, opal and calcium carbonate.
+* **BOXATM** ::
+* **cisonew** ::
+* **CFC** ::
+* **DIAGCO2** ::
+* **DMSPH** ::
+* **FB_BGC_OCE** ::
+* **natDIC** ::
+* **PBGC_CK_TIMESTEP** ::
+* **PNETCDF** ::
+* **PROGCO2** ::
+* **sedbypass** ::
+* **WLIN** ::
