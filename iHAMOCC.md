@@ -95,9 +95,6 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
   * *get_region* (funtion, public)
 * [get_pi_ph](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_pi_ph.F90) :: Read data for *pi_ph* variable (pre-industrial pH)
 
-## Atmospheric boundary layer
-* [get_cfc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_cfc.F90) :: CFC concentration from data sets
-
 ## Sediments and pore water
 * [mo_sedmnt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_sedmnt.F90) :: Sediment declaration and memory allocation
   * *mo_sedmnt* (module)
@@ -107,6 +104,9 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 * [powadi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/powadi.F90) :: Sediment pore water vertical diffusion with simultaneous dissolution.
 * [dipowa.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/dipowa.F90) :: Calculate vertical diffusion of sediment pore water properties and diffusive flux through the ocean/sediment interface.
 * [sedshi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/sedshi.F90) :: Shift solid sediment layer downwards, if layer is full.
+
+## Atmospheric boundary layer
+* [get_cfc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_cfc.F90) :: CFC concentration from data sets
 
 ## River input
 * [mo_riverinpt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_riverinpt.F90) :: Routines for reading and applying riverine nutrient and carbon input data
