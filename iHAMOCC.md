@@ -52,6 +52,8 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 **NOTE:** Steps marked by [optional: {*LABEL*}] are turned on/off depending on value of preprocessor flag {*LABEL*}.
 
 ## General support routines
+* [mo_chemcon.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_chemcon.F90) :: Parameter definitions for chemical formulas
+  * *mo_chemcon* (module)
 * [mo_control_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_control_bgc.F90) :: Declaration of variables
   * *mo_control_bgc* (module)
 * [beleg_parm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/beleg_parm.F90) :: Set BGC parameter values
