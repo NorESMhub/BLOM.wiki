@@ -71,6 +71,10 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 * [mo_carbch.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_carbch.F90) :: Variables for inorganic carbon cycle.
   * *mo_carbch* (module)
   * *alloc_mem_carbch* (public subroutine)
+* [mo_fedep.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_fedep.F90) :: Variables and routines for iron deposition
+  * *mo_fedep* (module)
+  * *ini_fedep* (public subroutine)
+  * *get_fedep* (public subroutine)
 * [carchm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm.F90) :: Inorganic carbon cycle.
 * [carchm_kequi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_kequi.F90) :: Calculate equilibrium constant for the carbonate system
 * [carchm_solve.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve.F90) :: Solve carbon chemistry.
