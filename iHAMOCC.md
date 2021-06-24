@@ -155,16 +155,31 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 * [write_netcdf_var.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/write_netcdf_var.F90) :: Gathers a global variable from all PEs and writes it to a NETCDF file
 
 ## List of preprocessor flags
-* **AGG** :: Sinking and aggregation of phosphorous mass, opal and calcium carbonate. Alternative to **WLIN**.
+* **AGG** :: Sinking and aggregation of phosphorous mass, opal and calcium carbonate. Alternative to *WLIN*. **DEFAULT IS WLIN**
 * **BOXATM** :: (??)
 * **cisonew** :: Turn on/off carbon isotopes
 * **CFC** :: Turn on/off CFC tracer
-* **DIAGCO2** :: Import diagnostic CO2 field from atmosphere(??). Alternative to **PROGCO2**.
+* **DIAGCO2** :: Import diagnostic CO2 field from atmosphere. Alternative to *PROGCO2*.
 * **DMSPH** :: Turn on/off dms_ph calculation based on pi_ph. **NOT ACTIVATED** (calculation with pi_ph is commented out)
-* **FB_BGC_OCE** ::
+* **FB_BGC_OCE** :: Feedback BGC-ocean, define variable *abs_oce*.
 * **natDIC** ::
-* **PBGC_CK_TIMESTEP** ::
+* **PBGC_CK_TIMESTEP** :: Debug *hamocc4bmc*, print fields with *inventory_bgc*.
+* **PBGC_OCNP_TIMESTEP** :: Debug *ocprod*, print fields with *inventory_bgc*.
 * **PNETCDF** ::
-* **PROGCO2** :: Import prognostic CO2 field from atmosphere(??). Alternative to **DIAGCO2**.
+* **PROGCO2** :: Import prognostic CO2 field from atmosphere. Alternative to *DIAGCO2*.
 * **sedbypass** :: Bypass sediment routines.
-* **WLIN** :: Linear model for sinking particulate matter(??). Alternative to **AGG**.
+* **WLIN** :: Linear model for sinking particulate matter(??). Alternative to *AGG*. **DEFAULT IS WLIN**
+
+Some preprocessor flags can be changed in the NorESM build system (see BLOM/cime_config/buildlib):
+* Default flags :: *HAMOCC*, *RESTART_BGC*, *WLIN*
+* $HAMOCC_CFC == TRUE :: *CFC*
+* $HAMOCC_NATTRC == TRUE :: *natDIC*
+* $HAMOCC_SEDBYPASS == TRUE :: *sedbypass*
+* $HAMOCC_CISO == TRUE :: *cisonew*
+  * Error if $HAMOCC_SEDPASS == FALSE
+* Select case based on $co2type:
+  * $co2type == prognostic :: *PROGCO2*
+  * $co2type == diagnostic :: *DIAGCO2*
+  * Error if $co2type is not one of "constant", "prognostic" or "diagnostic".
+
+Other preprocessor flags are not accessible by default. To ue these, it is best to edit the buildlib file direclty and add/edit flags in the default flag setting.
