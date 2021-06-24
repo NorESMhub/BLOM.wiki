@@ -86,6 +86,7 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 * [carchm_solve.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve.F90) :: Solve carbon chemistry.
 * [carchm_solve_DICsat.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve_DICsat.F90) :: Solve DICsat from TALK and pCO2.
 * [cyano.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/cyano.F90) ::  Nitrogen-fixation by cyano bacteria, followed by remineralisation and nitrification
+* [ocprod.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/ocprod.F90) :: Compute biological production, settling of debris, and related biogeochemistry
 
 ### Ocean BGC - initial conditions
 * [mo_Gdata_read.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_Gdata_read.F90) :: Routines for reading initial condition files for OMIP-BGC
@@ -93,8 +94,9 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
   * *set_Gdata* (subroutine, public)
   * *clean_Gdata* (subroutine, public)
   * *get_profile* (subroutine, public)
-  * *get_region* (funtion, public)
-* [get_pi_ph](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_pi_ph.F90) :: Read data for *pi_ph* variable (pre-industrial pH)
+  * *get_region* (function, public)
+* [profile_gd.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/profile_gd.F90) :: Initialise HAMOCC fields with gridded (1x1 deg) WOA and GLODAP data using the module mo_Gdata_read.
+* [get_pi_ph.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_pi_ph.F90) :: Read data for *pi_ph* variable (pre-industrial pH)
 
 ## Sediments and pore water
 * [mo_sedmnt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_sedmnt.F90) :: Sediment declaration and memory allocation
@@ -108,6 +110,7 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 
 ## Atmospheric boundary layer
 * [get_cfc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/get_cfc.F90) :: CFC concentration from data sets
+* [preftrc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/preftrc.F90) :: Update preformed tracers in the mixed layer.
 
 ## River input
 * [mo_riverinpt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_riverinpt.F90) :: Routines for reading and applying riverine nutrient and carbon input data
@@ -148,3 +151,5 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 * [ncout_hamocc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/ncout_hamocc.F) :: output routine for HAMOCC diagnostic fields
   * *ncwrt_bgc* (subroutine, public)
   * *hamoccvardef* (subroutine, public)
+* [read_netcdf_var.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/read_netcdf_var.F90) :: Reads a variable from a NETCDF file and distributes it to all PEs
+* [write_netcdf_var.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/write_netcdf_var.F90) :: Gathers a global variable from all PEs and writes it to a NETCDF file
