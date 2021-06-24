@@ -63,6 +63,12 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 * [trc_limitc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/trc_limitc.F) :: Remove negative tracer values
 
 ## Ocean biogeochemistry
+* [mo_biomod.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_biomod.F90) :: Variables for marine biology.
+  * *mo_biomod* (module)
+  * *alloc_mem_biomod* (public subroutine)
+* [mo_carbch.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_carbch.F90) :: Variables for inorganic carbon cycle.
+  * *mo_carbch* (module)
+  * *alloc_mem_carbch* (public subroutine)
 * [carchm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm.F90) :: Inorganic carbon cycle.
 * [carchm_kequi.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_kequi.F90) :: Calculate equilibrium constant for the carbonate system
 * [carchm_solve.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/carchm_solve.F90) :: Solve carbon chemistry.
