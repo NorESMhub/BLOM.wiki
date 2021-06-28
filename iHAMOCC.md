@@ -1,4 +1,4 @@
-The origin of iHAMOCC is the Hamburg ocean carbon cycle model (HAMOCC), originally developed at MPI in Hamburg. This model has been adapted for an isopycnic ("constant density") vertical coordinate framework by researchers in Bergen, who have created the now independent iHAMOCC model. Although different versions of HAMOCC share the same origin (e.g. iHAMOCC used for NorESM2, HAMOCC6 used for MPI-ESM1.2), they are developed independently and are not interchangable at current time (June 2021).
+The origin of iHAMOCC is the Hamburg ocean carbon cycle model (HAMOCC), originally developed at MPI in Hamburg. This model has been adapted for an isopycnic ("constant density") vertical coordinate framework by researchers in Bergen, who have created the now independent iHAMOCC model. Although different versions of HAMOCC share the same origin (e.g. iHAMOCC used for NorESM2, HAMOCC6 used for MPI-ESM1.2), they are developed independently and are not interchangeable at current time (June 2021).
 
 Although iHAMOCC is developed as a BGC component in the BLOM/iHAMOCC system, we still try to maintain a separation between BLOM and iHAMOCC source code, and a clean interface between the two. Hence, the core iHAMOCC code should not reference BLOM variables or parameters directly, but only those that have been defined for the BLOM/iHAMOCC interface. There are some exceptions to this general rule, mainly for the *mod_xc* module that defines parameters for the model dimensions.
 
@@ -17,7 +17,7 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
   * *alloc_mem_vgrid* (subroutine, public)
 * [blom2hamocc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/blom2hamocc.F) :: unit conversion, pass sediment and atmospheric fields from BLOM to iHAMOCC
 * [hamocc2blom.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc2blom.F) :: unit conversion, pass sediment and atmospheric fields from iHAMOCC to BLOM
-* [hamocc_init.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_init.F) :: HAMOCC intialization when coupled to BLOM.
+* [hamocc_init.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_init.F) :: HAMOCC initialization when coupled to BLOM.
 * [hamocc_step.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_step.F) :: HAMOCC time step when coupled to BLOM.
 
 ### Support for iHAMOCC restart files
@@ -146,7 +146,7 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
   * *msksrf* (subroutine, public)
   * *msklvl* (subroutine, public)
   * *bgczlv* (subroutine, public)
-* [accfields.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/accfields.F90) ::  Accumulate fields for time-avaraged output and write output
+* [accfields.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/accfields.F90) ::  Accumulate fields for time-averaged output and write output
 * [inventory_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/inventory_bgc.F90) :: calculate the BGC inventory.
 * [ncout_hamocc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/ncout_hamocc.F) :: output routine for HAMOCC diagnostic fields
   * *ncwrt_bgc* (subroutine, public)
@@ -182,4 +182,4 @@ Some preprocessor flags can be changed in the NorESM build system (see BLOM/cime
   * $co2type == diagnostic :: *DIAGCO2*
   * Error if $co2type is not one of "constant", "prognostic" or "diagnostic".
 
-Other preprocessor flags are not accessible by default. To ue these, it is best to edit the buildlib file direclty and add/edit flags in the default flag setting.
+Other preprocessor flags are not accessible by default. To use these, it is best to edit the buildlib file directly and add/edit flags in the default flag setting.
