@@ -162,10 +162,10 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 * **DIAGCO2** :: Import diagnostic CO2 field from atmosphere. Alternative to *PROGCO2*.
 * **DMSPH** :: Turn on/off dms_ph calculation based on pi_ph. **NOT ACTIVATED** (calculation with pi_ph is commented out)
 * **FB_BGC_OCE** :: Feedback BGC-ocean, define variable *abs_oce*.
-* **natDIC** ::
+* **natDIC** :: Turn on/off separate budget for natural (background) DIC(??)
 * **PBGC_CK_TIMESTEP** :: Debug *hamocc4bmc*, print fields with *inventory_bgc*.
 * **PBGC_OCNP_TIMESTEP** :: Debug *ocprod*, print fields with *inventory_bgc*.
-* **PNETCDF** ::
+* **PNETCDF** :: Use PNETCDF library for reading/writing netCDF files.
 * **PROGCO2** :: Import prognostic CO2 field from atmosphere. Alternative to *DIAGCO2*.
 * **sedbypass** :: Bypass sediment routines.
 * **WLIN** :: Linear model for sinking particulate matter(??). Alternative to *AGG*. **DEFAULT IS WLIN**
