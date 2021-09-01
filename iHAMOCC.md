@@ -11,12 +11,12 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
 * [mo_intfcblom.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_intfcblom.F90) :: Declaration and memory allocation related to the BLOM-iHAMOCC interface. This includes 2-time-level copies of sediment and atmospheric fields.
   * *mo_intfcblom* (module)
   * *alloc_mem_intfcblom* (subroutine, public)
+  * *blom2hamocc* (subroutine, public) :: unit conversion, pass sediment and atmospheric fields from BLOM to iHAMOCC
+  * *hamocc2blom* (subroutine, public) :: unit conversion, pass sediment and atmospheric fields from iHAMOCC to BLOM
 * [mo_vgrid.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_vgrid.F90) :: Declaration, memory allocation, and routines related to the vertical grid structure. These have to be recalculated every time step when iHAMOCC is coupled to BLOM.
   * *mo_vgrid* (module)
   * *set_vgrid* (subroutine, public)
   * *alloc_mem_vgrid* (subroutine, public)
-* [blom2hamocc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/blom2hamocc.F) :: unit conversion, pass sediment and atmospheric fields from BLOM to iHAMOCC
-* [hamocc2blom.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc2blom.F) :: unit conversion, pass sediment and atmospheric fields from iHAMOCC to BLOM
 * [hamocc_init.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_init.F) :: HAMOCC initialization when coupled to BLOM.
 * [hamocc_step.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_step.F) :: HAMOCC time step when coupled to BLOM.
 
