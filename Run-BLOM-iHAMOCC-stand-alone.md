@@ -45,6 +45,14 @@ $ meson setup builddir --buildtype=debugoptimized -D mpi=true -D parallel_netcdf
 $ meson compile -C builddir
 ```
 
+#### Build code with ecosystem model iHAMOCC
+The iHAMOCC component can be enabled by setting the build option `ecosys=true`. The
+source code does not input data that are needed for iHAMOCC, so this needs to be
+provided separately.
+```bash
+$ meson setup builddir_eco --buildtype=debugoptimized -D ecosys=true
+```
+
 #### Changing compiler
 To change the compiler one must define the `FC` (Fortran compiler) and `CC` (C
 compiler) environment variables. As an example, the following changes the
