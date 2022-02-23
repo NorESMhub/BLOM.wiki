@@ -40,6 +40,7 @@ $ meson compile -C builddir
 ```
 
 The same configuration when setting up would be
+
 ```bash
 $ meson setup builddir --buildtype=debugoptimized -D mpi=true -D parallel_netcdf=true
 $ meson compile -C builddir
@@ -50,6 +51,7 @@ BLOM/iHAMOCC supports OpenMP, but meson will only build BLOM/iHAMOCC with OpenMP
 is supported on the local system. The OpenMP argument has three options: 'auto' (default),
 'enabled' and 'disabled'. For some test cases (e.g. single column) it can be more efficient
 to run without any parallel processing, i.e. build with
+
 ```bash
 $ meson setup builddir --buildtype=debugoptimized -D openmp=disabled
 ```
@@ -58,6 +60,7 @@ $ meson setup builddir --buildtype=debugoptimized -D openmp=disabled
 The iHAMOCC component can be enabled by setting the build option `ecosys=true`. The
 source code does not include input data that are needed for iHAMOCC, so this needs to be
 provided separately.
+
 ```bash
 $ meson setup builddir_eco --buildtype=debugoptimized -D ecosys=true
 ```
