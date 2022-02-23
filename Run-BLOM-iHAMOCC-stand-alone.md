@@ -96,3 +96,17 @@ single test with:
 ```bash
 $ meson test -C builddir "run single_column"
 ```
+
+#### Problem with memory stack size
+Sometimes the BLOM/iHAMOCC model will stop at the initiation phase with a
+segmentation fault, indicating a problem with memory access. One possible cause
+for this problem may be that the program is running out of stack memory, in which
+case you need to increase the memory stack size. To check the current stack size,
+execute the following
+
+```bash
+$ ulimit -a   # full list of resource limits
+$ ulimit -s   # stack size limit in kbytes
+```
+
+The stack size is often limited to 8192 kbytes (8 MB) by default. 
