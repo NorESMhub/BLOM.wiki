@@ -78,6 +78,12 @@ $ meson compiler -C builddir
 After the first line all subsequent compiles (and changes with `meson
 configure`) will utilize the Intel compiler to build and link BLOM.
 
+Similarly, to change the mpi library to mpiifort
+
+```bash
+$ FC=ifort I_MPI_F90=mpifort meson setup builddir
+```
+
 ### Running tests
 After successfully building the code it can be a good idea to test that the code
 behaves as expected and changes to the code does not affect the output.
