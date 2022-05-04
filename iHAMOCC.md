@@ -157,6 +157,7 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## List of preprocessor flags
 * **AGG** :: Sinking and aggregation of phosphorous mass, opal and calcium carbonate. Alternative to *WLIN*. **DEFAULT IS WLIN**
 * **BOXATM** :: (??)
+* **BROMO** :: Turn on/off bromoform tracer
 * **cisonew** :: Turn on/off carbon isotopes
 * **CFC** :: Turn on/off CFC tracer
 * **DIAGCO2** :: Import diagnostic CO2 field from atmosphere. Alternative to *PROGCO2*.
