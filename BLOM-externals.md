@@ -2,7 +2,7 @@
 
 There are 2 more or less automaic ways, in addition to cloning CVMix-src from github.
 
-1. If you build *BLOM/iHAMOCC* within the *NorESM* build system, you need to make the `checkout_externals` script aware of the *CVmix* repository. This is done by including the line `externals = Externals_BLOM.cfg` in the `[blom]` section of the externals file. The `Externals_BLOM.cfg` file should be available from the root folder in the *BLOM/iHAMOCC* repository, and points to the right version of *CVmix*.
+1. If you build *BLOM/iHAMOCC* within the *NorESM* build system, you need to make the `checkout_externals` script aware of the *CVmix* repository. This is done by including the line `externals = Externals_BLOM.cfg` in the `[blom]` section of the NorESM `Externals.cfg` file. The `Externals_BLOM.cfg` file should be available from the root folder in the *BLOM/iHAMOCC* repository, and points to the right version of *CVmix*.
 
 ```
 [blom]
