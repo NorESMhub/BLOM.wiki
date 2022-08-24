@@ -16,8 +16,8 @@ required = True
 
 2. If you want to clone BLOM/iHAMOCC from github and include CVmix-src in the cloning process, you can run the command
 ```
-git clone --recurse-submodules [git@github.com](mailto:git@github.com):NorESMhub/BLOM.git
+git clone --recurse-submodules https://github.com/NorESMhub/BLOM.git
 ```
 There are a "git submodule" commands you can run to init/add/update/delete submodules, see "git --help submodule".
 
-3. Finally, you can always clone CVMix-src diretly from https://github.com/CVMix/CVMix-src but this will probably give you a newer version than the one tat has been tested with BLOM.
+3. Finally, you can always clone CVMix-src diretly from https://github.com/CVMix/CVMix-src but this will probably give you a newer version than the one that has been tested with BLOM.
