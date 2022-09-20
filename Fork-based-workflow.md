@@ -154,3 +154,14 @@ This opens up a new web page where you can review the changes between `<feature>
 * base: master <- compare: feature
 * base: feature <- compare: master
 4. Create the pull request
+
+### Merge master into a feature branch: conflicts
+
+When comparing branches under github, the system will check if there are potential conflicts. When no conflicts are detected, a green check mark with the text "Able to merge" will appear at the top of the comparison web page. If instead you get a conflict at this stage, you may want to do the merge locally first, resolve the conflicts, and then create a pull request from your locally merged branch.
+
+1. From your local clone, check out the `master` branch
+2. Create a new merge branch `<merge>` on top of `master`
+3. Merge the `<merge>` branch into the feature branch `<feature>`
+4. Resolve conflicts
+5. Create a pull request from `<merge>` to `<feature>` in the github repository
+6. After completing the pull request, update the local `<feature>` branch with changes from github, and delete the now obsolete `<merge>` branch.
