@@ -144,9 +144,12 @@ The '-p' (prune) flag in fetch removes any remote-tracking references that no lo
 ## Merge the master branch into a feature branch
 
 This can be done directly in the github web interface:
+
 1. Switch to the feature branch `<feature>`
 2. Under the "contribute" button, click the "compare" button
-This opens up a new web page where you can review the changes between `<feature>` and `master`. At the top of the page is an option to merge `<feature>` into `master`, but this can be reversed.
+
+This opens up a new web page where you can review the changes between `<feature>` and `master`. At the top of the page is an option to merge `<feature>` into `master`, but this sequence can be reversed.
+
 3. Reverse the suggested pull request
 * base: master <- compare: feature
 * base: feature <- compare: master
