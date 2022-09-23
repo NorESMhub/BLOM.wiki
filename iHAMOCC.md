@@ -17,8 +17,8 @@ iHAMOCC extends the number of ocean tracers that is defined in BLOM, and use the
   * *mo_vgrid* (module)
   * *set_vgrid* (subroutine, public)
   * *alloc_mem_vgrid* (subroutine, public)
-* [hamocc_init.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_init.F) :: HAMOCC initialization when coupled to BLOM.
-* [hamocc_step.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_step.F) :: HAMOCC time step when coupled to BLOM.
+* [hamocc_init.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_init.F90) :: HAMOCC initialization when coupled to BLOM.
+* [hamocc_step.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc_step.F90) :: HAMOCC time step when coupled to BLOM.
 
 ### Support for iHAMOCC restart files
 The ability to write and read restart files also depend partly on the BLOM structure, hence the support for iHAMOCC restart files also reference some BLOM modules directly.
@@ -26,7 +26,7 @@ The ability to write and read restart files also depend partly on the BLOM struc
 * [aufr_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/aufr_bgc.F90) :: Read restart data to continue an interrupted integration.
 * [aufw_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/aufw_bgc.F90) :: Write restart data for continuation of interrupted integration.
 * [netcdf_def_vardb.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/netcdf_def_vardb.F90) :: Define NetCDF variables
-* [restart_hamoccwt.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/restart_hamoccwt.F) :: Wrapper for aufw_bgc subroutine, called from external tracer routine *restart_trcwt*.
+* [restart_hamoccwt.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/restart_hamoccwt.F90) :: Wrapper for aufw_bgc subroutine, called from external tracer routine *restart_trcwt*.
 
 ## iHAMOCC main routine
 * [hamocc4bcm.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/hamocc4bcm.F90) :: Main routine for iHAMOCC
@@ -63,7 +63,7 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
 ## Tracer specific routines
 * [mo_param1_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_param1_bgc.F90) :: Define indices for tracer arrays
   * *mo_param1_bgc* (module)
-* [trc_limitc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/trc_limitc.F) :: Remove negative tracer values
+* [trc_limitc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/trc_limitc.F90) :: Remove negative tracer values
 
 ## Ocean biogeochemistry
 * [mo_biomod.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/mo_biomod.F90) :: Variables for marine biology.
@@ -148,7 +148,7 @@ The subroutine *hamocc4bcm* is called from *hamocc_step*, once per time step, an
   * *bgczlv* (subroutine, public)
 * [accfields.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/accfields.F90) ::  Accumulate fields for time-averaged output and write output
 * [inventory_bgc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/inventory_bgc.F90) :: calculate the BGC inventory.
-* [ncout_hamocc.F](https://github.com/NorESMhub/BLOM/blob/master/hamocc/ncout_hamocc.F) :: output routine for HAMOCC diagnostic fields
+* [ncout_hamocc.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/ncout_hamocc.F90) :: output routine for HAMOCC diagnostic fields
   * *ncwrt_bgc* (subroutine, public)
   * *hamoccvardef* (subroutine, public)
 * [read_netcdf_var.F90](https://github.com/NorESMhub/BLOM/blob/master/hamocc/read_netcdf_var.F90) :: Reads a variable from a NETCDF file and distributes it to all PEs
