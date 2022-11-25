@@ -72,7 +72,7 @@ compiler suite to the Intel compilers.
 
 ```bash
 $ CC=icc FC=ifort meson setup builddir --buildtype=debugoptimized
-$ meson compiler -C builddir
+$ meson compile -C builddir
 ```
 
 After the first line all subsequent compiles (and changes with `meson
