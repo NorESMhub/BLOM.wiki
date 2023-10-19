@@ -3,7 +3,7 @@ Regression testing for BLOM/iHAMOCC development can be done with the buildt-in C
 
 #### Regression test system
 
-The regression test system is located under `cime/scripts`, and invoked by running
+The regression test system is located under `cime/scripts`, and called by running
 ```bash
 ./create_test TESTNAME
 ```
