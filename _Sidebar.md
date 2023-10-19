@@ -11,6 +11,7 @@ __Table of contents__
   + [Merge master into a branch](https://github.com/NorESMhub/BLOM/wiki/Fork-based-workflow#merge-the-master-branch-into-a-feature-branch)
 - [Run BLOM/iHAMOCC stand alone](https://github.com/NorESMhub/BLOM/wiki/Run-BLOM-iHAMOCC-stand-alone)
 - [BLOM externals](https://github.com/NorESMhub/BLOM/wiki/BLOM-externals)
+- [Run BLOM/iHAMOCC regression tests with NorESM](https://github.com/NorESMhub/BLOM/wiki/BLOM-iHAMOCC-regression-testing-with-NorESM)
 - [BLOM/iHAMOCC test cases](https://github.com/NorESMhub/BLOM/wiki/BLOM-iHAMOCC-test-cases)
 - [Maintainers corner](https://github.com/NorESMhub/BLOM/wiki/Maintainers-corner)
 - [iHAMOCC](https://github.com/NorESMhub/BLOM/wiki/iHAMOCC)

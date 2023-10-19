@@ -1,1 +1,1 @@
-BLOM wiki, &copy; Copyright 2021, [BLOM development team](https://github.com/orgs/NorESMhub/teams/blom-core). This documentation is licensed under a ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.
+BLOM wiki, &copy; Copyright 2023, [BLOM development team](https://github.com/orgs/NorESMhub/teams/blom-core). This documentation is licensed under a ShareAlike 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.
