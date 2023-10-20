@@ -21,15 +21,20 @@ aux_blom_noresm: ERS_Ld5.T62_tn14_wtn14nw.NOINY_WW3.betzy_intel
 aux_blom_noresm: ERS_Ld5.T62_tn14_wtn14nw.NOINY_WW3.betzy_intel.blom-wavice
 ```
 
-
 #### Run a single test on betzy
 
 ```bash
 ./create_test 
-    SMS_D_Ld1.T62_tn14.NOINYOC.betzy_intel
-    --xml-machine betzy
-    --xml-compiler intel 
+    SMS_D_Ld1.T62_tn14.NOINYOC.betzy_intel     
     --project <your_project>
+or
+
+./create_test
+    SMS_D_Ld1.T62_tn14.NOINYOC.betzy_intel.blom-hamocc2 
+    --project <your_project>
+
+Will bring in xmlchanges and user_nl changes from 
+   $SRCROOT/components/blom/cime_config/testdefs/testmods/blom/hamocc1/
 ```
 
 
