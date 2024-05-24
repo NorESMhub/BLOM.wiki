@@ -169,11 +169,6 @@ RUN_CHECKOUT="yes"
 REPO=${REPO:-"https://github.com/NorESMhub/NorESM"}
 SRCROOT="/cluster/projects/${PROJECT}/${USER}/NORESM/NorESM"
 
-# # Copy this run script to CASEDIR
-# COPY_THIS_FILE="yes"
-# this_file="${PWD}/"; this_file+=$(basename "$0")
-# echo "Running ${this_file}"
-
 
 ##--- Function: Check for execution errors ---
 perror() {
