@@ -51,6 +51,8 @@ Will bring in xmlchanges and user_nl changes from
 
 #### Generate new baselines
 
+**NOTE:** The default path (on betzy) for NorESM baseline tests is `/cluster/shared/noresm/noresm_baselines`, whereas baselines for BLOM development should go under `/cluster/shared/noresm/noresm_baselines/blom_develop`. Naming convention for BLOM development baselines is `--generate <NorESM-tag>_<BLOM-development-tag>`, where the BLOM development tag typically will be on the format `dev#.#.#.#`. 
+
 ```bash
 ./create_test 
     --xml-category aux_blom_noresm
