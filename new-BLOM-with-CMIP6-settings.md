@@ -9,7 +9,8 @@ Users may want to run new versions of BLOM/iHAMOCC, but retain a model state as 
 ./xmlchange BLOM_UNIT=cgs
 ```
 
-3. Set entries in the `user_nl_blom` file:
+3. Set entries in the `user_nl_blom` file 
+For resolution `T62_tn21`:
 ```
 EDANIS = .false.
 EDDF2D = .false.
@@ -18,5 +19,16 @@ RHSCTP = .false.
 EGC = 0.5
 EGMNDF = 100.e4     
 EGMXDF = 1000.e4
+RHISCF = 0.
+```
+For resolution `T62_tn14`:
+```
+EDANIS = .false.
+EDDF2D = .false.
+EDSPRS = .true.
+RHSCTP = .false.
+EGC = 0.85
+EGMNDF = 100.e4     
+EGMXDF = 1500.e4
 RHISCF = 0.
 ```
