@@ -10,6 +10,7 @@ Users may want to run new versions of BLOM/iHAMOCC, but retain a model state as 
 ```
 
 3. Set entries in the `user_nl_blom` file 
+
 For resolution `T62_tn21`:
 ```
 EDANIS = .false.
